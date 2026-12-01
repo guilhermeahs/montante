@@ -42,7 +42,7 @@ async (page) => {
 
   await page.goto(url);
   await heading(screens[0][1]).waitFor();
-  verify(JSON.stringify(await primary.getByRole('link').allTextContents()) === JSON.stringify(['Início', 'Simular', 'Investir', 'Aprender']), 'Destinos principais');
+  verify(JSON.stringify(await primary.getByRole('link').allTextContents()) === JSON.stringify(['Início', 'Planejar', 'Simular', 'Investir', 'Aprender']), 'Destinos principais');
   const start = page.getByRole('link', { name: 'Começar uma simulação', exact: true });
   const practice = page.getByRole('link', { name: 'Entrar no mercado simulado', exact: true });
   verify(await start.getAttribute('href') === '#simulador' && await practice.getAttribute('href') === '#mercado', 'Jornadas do Início');

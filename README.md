@@ -24,6 +24,7 @@ npm test
 | Jornada | Telas e endereços |
 | --- | --- |
 | Início | Duas formas de começar e gráfico calculado (`#inicio`) |
+| Planejar | Saúde financeira (#saude-financeira), Liberdade financeira (#liberdade-financeira) |
 | Simular | Juros compostos (`#simulador`), Comparar modalidades (`#comparador`), Metas e cenários (`#metas`) |
 | Investir | Visão geral (`#painel`), Mercado simulado (`#mercado`), Minha carteira (`#carteira`) |
 | Aprender | Conceitos e glossário (`#aprender`), Quiz e atividades (`#quiz`) |

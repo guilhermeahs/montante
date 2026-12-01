@@ -1,3 +1,4 @@
+import { renderHealth, renderFreedom } from './pages/planejar.js';
 import { renderHome } from './pages/inicio.js';
 import { renderSimulator } from './pages/simulador.js';
 import { renderComparator } from './pages/comparador.js';
@@ -12,6 +13,8 @@ import { observeState, store } from './services/storage.js';
 
 const routes = new Map([
   ['inicio', { label: 'Início', render: renderHome }],
+  ['saude-financeira', { label: 'Saúde financeira', render: renderHealth }],
+  ['liberdade-financeira', { label: 'Liberdade financeira', render: renderFreedom }],
   ['simulador', { label: 'Juros compostos', render: renderSimulator }],
   ['comparador', { label: 'Comparar modalidades', render: renderComparator }],
   ['metas', { label: 'Metas e cenários', render: renderGoals }],
@@ -24,6 +27,7 @@ const routes = new Map([
 ]);
 const sections = [
   { label: 'Início', entry: 'inicio' },
+  { label: 'Planejar', entry: 'saude-financeira', tabs: ['saude-financeira', 'liberdade-financeira'] },
   { label: 'Simular', entry: 'simulador', tabs: ['simulador', 'comparador', 'metas'] },
   { label: 'Investir', entry: 'painel', tabs: ['painel', 'mercado', 'carteira'] },
   { label: 'Aprender', entry: 'aprender', tabs: ['aprender', 'quiz'] }

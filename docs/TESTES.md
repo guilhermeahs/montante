@@ -33,3 +33,5 @@ npx --yes --package @playwright/cli playwright-cli -s=montante-toque close
 ```
 
 Os testes emulam toque em 360 e 390 px. O primeiro percorre períodos pelo gráfico, pelos botões e pelo teclado, confere o foco no resultado, toca nas quatro categorias e verifica a tabela ao rolar horizontalmente. O teste de risco cobre taxa, duas vendas no mesmo dia, data do crédito, atalho para o relógio, recarga, sincronização entre abas, bloqueio de compra sem caixa e reinvestimento após avançar.
+
+Planejamento: tests/personal-planning.test.js cobre diagnóstico, déficit, taxa real negativa, meta atingida e não atingida. Execute scripts/smoke-planning.cjs na sessão Playwright para verificar as novas rotas, aporte transferido, cálculo, gráfico, validação, CSS e responsividade.

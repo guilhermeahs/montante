@@ -33,6 +33,7 @@ export function renderHome(main) {
         <p class="muted chart-basis">${money(example.initial)} iniciais · ${money(example.contribution)}/mês · ${percent(example.rate)} a.m.</p>
       </section>
     </section>
+    <section class="card section stacked"><p class="eyebrow">Novo · Planejamento financeiro</p><h2>Organize seu dinheiro antes de investir</h2><p>Conheça sua saúde financeira e estime o caminho para a liberdade financeira.</p><div class="actions"><a class="button" href="#saude-financeira">Fazer diagnóstico</a><a class="button secondary" href="#liberdade-financeira">Planejar meu futuro</a></div></section>
     <section class="home-guide section" aria-labelledby="como-funciona">
       <h2 id="como-funciona">Como funciona</h2>
       <ol class="home-steps">

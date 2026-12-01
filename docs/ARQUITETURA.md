@@ -17,3 +17,5 @@ A carteira é reconstruída do extrato em `portfolio-engine.js`. Operações tra
 `planning.js` calcula metas, cenários e inflação com o mesmo motor do Simulador. `educacao.js` contém glossário e quiz. Metas, respostas e tema ficam no documento local e no backup. Campos de trabalho ainda não salvos e premissas de comparação editadas duram a sessão.
 
 Uma integração externa poderá implementar o contrato do provedor com uma fonte própria e adaptar a configuração de origem. Cotações reais podem ter atraso, restrições de uso e limites de API. Qualquer credencial privada deve ficar em um serviço intermediário.
+
+A jornada Planejar usa js/pages/planejar.js e js/core/personal-planning.js. Os rascunhos pessoais são mantidos somente em memória da aba; o estado v5, backup e dinheiro fictício permanecem separados. O plano reaproveita a conversão de taxa do motor financeiro e admite taxa real negativa.

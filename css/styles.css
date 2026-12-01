@@ -321,3 +321,25 @@ progress { display: block; width: 100%; margin: .5rem 0 1rem; accent-color: var(
   .chart-values { display: grid; grid-template-columns: 1fr; }
   .chart-values > span { justify-content: space-between; }
 }
+
+/* Planejamento financeiro: componentes compartilhados com os temas existentes. */
+.health-summary { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.health-ring { width: 8rem; height: 8rem; border-radius: 50%; background: conic-gradient(var(--chart-green) var(--score), var(--border) 0); display: grid; place-items: center; flex: none; }
+.health-ring > span { display: grid; place-content: center; text-align: center; width: 6.65rem; height: 6.65rem; border-radius: 50%; background: var(--surface); }
+.health-ring strong { font-size: 2.2rem; line-height: 1.15; color: var(--ink); }
+.health-ring small { color: var(--muted); }
+.health-meter-label { display: flex; justify-content: space-between; gap: .5rem; font-size: .9rem; }
+.health-meter { width: 100%; height: .65rem; accent-color: var(--chart-green); }
+.planning-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 1rem 0; }
+.planning-metrics .metric { min-height: 0; padding: .85rem; }
+.planning-metrics .metric strong { font-size: clamp(1rem, 2vw, 1.45rem); }
+@media (max-width: 420px) { .planning-metrics { grid-template-columns: minmax(0, 1fr); } }
+
+.planning-columns { align-items: start; }
+.planning-compare { display: grid; gap: .65rem; margin-block: .75rem; }
+.planning-compare > div { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; padding: .75rem; border: 1px solid var(--border); border-radius: 10px; }
+.planning-compare span { color: var(--muted); font-size: .9rem; }
+.health-meter { appearance: none; border: 0; border-radius: 1rem; background: var(--border); overflow: hidden; }
+.health-meter::-webkit-progress-bar { background: var(--border); }
+.health-meter::-webkit-progress-value { background: var(--chart-green); border-radius: 1rem; }
+.health-meter::-moz-progress-bar { background: var(--chart-green); border-radius: 1rem; }

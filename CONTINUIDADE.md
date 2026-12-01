@@ -111,3 +111,6 @@ git archive --format=zip --output=../Montante-publicacao.zip HEAD index.html css
 # Como continuar com a próxima conta
 
 Abra este checkout, leia README e AGENTS, rode `git status -sb` e `git fetch origin` para conferir a revisão remota. Se a árvore estiver limpa e houver avanço remoto linear, rode `git pull --ff-only`. Em seguida, execute `npm test` e `npm start`. Abra `http://127.0.0.1:4178/#dados` para o roteiro de demonstração e siga a primeira tarefa pendente.
+
+# 01/12/2026 — Planejamento pessoal
+Novas rotas #saude-financeira e #liberdade-financeira na jornada Planejar. O índice didático pondera poupança (40%), reserva (35%) e dívidas (25%). O plano estima patrimônio-alvo por retirada anual e acumulação em termos reais, até 600 meses, com comparação de aportes. A sobra do diagnóstico pode ser transferida ao plano. Dados pessoais ficam somente em memória da aba, sem alterar o estado v5 ou backups. Sem PDF, backend ou alterações no mercado virtual. Publicado em 01/12/2026 no Cloudflare Pages. Prévia: https://2987125e.montante-educacao.pages.dev/; produção: https://7bee8e52.montante-educacao.pages.dev/. Smoke de Planejamento passou localmente, na prévia e no domínio público (1440, 390 e 360 px); lint de 50 arquivos e 40 testes passaram.
